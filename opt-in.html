@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>How Opt-In Works — Personal SMS Assistant</title></head>
+<body style="font-family:Georgia,serif;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.6">
+<h1>How Opt-In Works</h1>
+<p>This messaging program has exactly one recipient: Steven Wang, the sole proprietor who operates the service. Consent is collected as follows.</p>
+<h2>Step 1 — Owner enrolls his own number</h2>
+<p>During setup of his personal research assistant application (software he owns and runs on his own computer), the owner enters his own mobile phone number into the application's recipient allowlist configuration:</p>
+<pre style="background:#f4f4f4;padding:12px;border-radius:6px;overflow-x:auto"># sms-bridge configuration — recipient allowlist
+# By listing a number here the owner consents to receive
+# automated SMS responses to requests he sends to the service.
+# Message frequency varies. Message &amp; data rates may apply.
+# Reply STOP to opt out, HELP for help.
+SMS_BRIDGE_ALLOWED=+1650XXXXXXX   # owner's own mobile number</pre>
+<p>No other numbers can receive messages: the application refuses to send to any number not in this owner-controlled allowlist.</p>
+<h2>Step 2 — Every conversation is recipient-initiated</h2>
+<p>The service never sends unsolicited messages. The owner initiates each conversation by texting the service number first; the service replies to that request (for example, "Your chart is ready" with a secure link).</p>
+<h2>Disclosures</h2>
+<p>Message frequency varies based on the owner's own requests. Message and data rates may apply. Reply STOP to cancel at any time; reply HELP for help or contact smwang97@gmail.com. See the <a href="privacy.html">Privacy Policy</a> (mobile information is never shared with third parties; opt-in data and consent are not shared) and <a href="terms.html">Terms &amp; Conditions</a>.</p>
+</body></html>
