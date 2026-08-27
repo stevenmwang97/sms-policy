@@ -2,9 +2,10 @@
 <body style="font-family:Georgia,serif;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.6">
 <h1>How Opt-In Works</h1>
 <p>This messaging program has exactly one recipient: Steven Wang, the sole proprietor who operates the service. Consent is collected as follows.</p>
-<h2>Step 1 — Owner enrolls his own number</h2>
-<p>During setup of his personal research assistant application (software he owns and runs on his own computer), the owner enters his own mobile phone number into the application's recipient allowlist configuration:</p>
+<h2>Step 1 — Owner optionally enrolls his own number</h2>
+<p>SMS notifications are an optional feature. The application is fully usable without them, and consent to receive messages is never a condition of using the application or completing any transaction. To turn notifications on, the owner enters his own mobile phone number into the application's notification settings; leaving the setting empty simply disables SMS:</p>
 <pre style="background:#f4f4f4;padding:12px;border-radius:6px;overflow-x:auto"># sms-bridge configuration — recipient allowlist
+# OPTIONAL setting - leave empty to disable SMS entirely.
 # By listing a number here the owner consents to receive
 # automated SMS responses to requests he sends to the service.
 # Message frequency varies. Message &amp; data rates may apply.
